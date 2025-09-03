@@ -1,6 +1,6 @@
-agent_name = "quickstart"
-image = "your_username/quickstart:0.1"
-secret_set = "quickstart-secrets"
+agent_name = "speechmatics-bot"
+image = "aaronng91/speechmatics-bot:0.3"
+secret_set = "speechmatics-bot-secrets"
 
 [scaling]
 	min_agents = 1
